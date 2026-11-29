@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sortilege — Learn tarot with your own deck</title>
+  <meta name="description" content="Learn tarot with your own deck. Draw a card, see what it means, and browse all 78 cards — a free taster of the Sortilege app.">
+  <meta name="theme-color" content="#0d0a17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230d0a17'/><path d='M20 6a10 10 0 1 0 0 20a8 8 0 1 1 0-20z' fill='%23d4af6a'/></svg>">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <header class="top">
+    <h1 class="brand"><span class="moon" aria-hidden="true">☾</span> Sortilege</h1>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-view="read" aria-selected="true">Read</button>
+      <button role="tab" data-view="grimoire">Grimoire</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-read" class="view"></section>
+    <section id="view-grimoire" class="view" hidden></section>
+  </main>
+
+  <aside class="promo">
+    <p class="small"><strong>Sortilege for iPhone</strong> adds three-card and Celtic Cross spreads, quizzes that grow harder as you learn each card, and a reading journal that notices recurring cards. <span class="muted">Coming soon.</span></p>
+  </aside>
+
+  <dialog id="modal"><div class="modal-body"></div></dialog>
+
+  <noscript>Sortilege needs JavaScript.</noscript>
+  <script type="module" src="js/taster.js"></script>
+</body>
+</html>

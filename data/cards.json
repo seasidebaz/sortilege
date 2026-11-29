@@ -1,0 +1,2110 @@
+{
+  "cards": [
+    {
+      "id": "the-fool",
+      "name": "The Fool",
+      "arcana": "major",
+      "suit": null,
+      "rank": 0,
+      "element": "air",
+      "symbol": "Figure stepping off a cliff with a small white dog",
+      "upright": {
+        "keywords": [
+          "beginnings",
+          "spontaneity",
+          "leap of faith",
+          "innocence"
+        ],
+        "meaning": "A fresh start is calling and you do not need every answer before you begin. Trust your curiosity and take the leap with an open heart."
+      },
+      "reversed": {
+        "keywords": [
+          "recklessness",
+          "naivety",
+          "hesitation",
+          "poor judgement"
+        ],
+        "meaning": "You may be rushing in without looking, or holding back out of fear of the unknown. Check the ground beneath you before you jump, but do not let caution freeze you entirely."
+      }
+    },
+    {
+      "id": "the-magician",
+      "name": "The Magician",
+      "arcana": "major",
+      "suit": null,
+      "rank": 1,
+      "element": "air",
+      "symbol": "Robed figure pointing up and down, four suit tools on table",
+      "upright": {
+        "keywords": [
+          "manifestation",
+          "willpower",
+          "skill",
+          "resourcefulness"
+        ],
+        "meaning": "You have every tool you need to make this happen. Focus your intention and turn ideas into action."
+      },
+      "reversed": {
+        "keywords": [
+          "manipulation",
+          "untapped talent",
+          "trickery",
+          "scattered focus"
+        ],
+        "meaning": "Your talents are going unused, or someone is using theirs to deceive. Check motives, including your own, and refocus your energy."
+      }
+    },
+    {
+      "id": "the-high-priestess",
+      "name": "The High Priestess",
+      "arcana": "major",
+      "suit": null,
+      "rank": 2,
+      "element": "water",
+      "symbol": "Veiled woman seated between black and white pillars with crescent moon",
+      "upright": {
+        "keywords": [
+          "intuition",
+          "mystery",
+          "inner voice",
+          "hidden knowledge"
+        ],
+        "meaning": "The answer lies within rather than in outside advice. Be still, listen to your intuition and trust what you sense beneath the surface."
+      },
+      "reversed": {
+        "keywords": [
+          "secrets",
+          "disconnection",
+          "ignored instincts",
+          "surface thinking"
+        ],
+        "meaning": "You are tuning out your inner voice or something is being kept hidden. Make quiet time to reconnect with what you already know."
+      }
+    },
+    {
+      "id": "the-empress",
+      "name": "The Empress",
+      "arcana": "major",
+      "suit": null,
+      "rank": 3,
+      "element": "earth",
+      "symbol": "Crowned woman on cushions in a lush wheat field",
+      "upright": {
+        "keywords": [
+          "abundance",
+          "nurturing",
+          "fertility",
+          "sensuality"
+        ],
+        "meaning": "Growth, comfort and creativity flourish around you. Nurture yourself and others, and enjoy the pleasures of the physical world."
+      },
+      "reversed": {
+        "keywords": [
+          "smothering",
+          "creative block",
+          "dependence",
+          "self-neglect"
+        ],
+        "meaning": "You may be giving so much care to others that you neglect yourself, or creativity feels stalled. Restore balance by tending to your own needs first."
+      }
+    },
+    {
+      "id": "the-emperor",
+      "name": "The Emperor",
+      "arcana": "major",
+      "suit": null,
+      "rank": 4,
+      "element": "fire",
+      "symbol": "Bearded ruler on stone throne carved with rams’ heads",
+      "upright": {
+        "keywords": [
+          "authority",
+          "structure",
+          "stability",
+          "leadership"
+        ],
+        "meaning": "Order and discipline will serve you now. Take charge, set clear rules and lead with steady confidence."
+      },
+      "reversed": {
+        "keywords": [
+          "tyranny",
+          "rigidity",
+          "domination",
+          "lack of discipline"
+        ],
+        "meaning": "Control has tipped into inflexibility, or structure is missing altogether. Ask whether you are leading or simply imposing."
+      }
+    },
+    {
+      "id": "the-hierophant",
+      "name": "The Hierophant",
+      "arcana": "major",
+      "suit": null,
+      "rank": 5,
+      "element": "earth",
+      "symbol": "Religious figure blessing two kneeling acolytes, crossed keys below",
+      "upright": {
+        "keywords": [
+          "tradition",
+          "convention",
+          "institutions",
+          "spiritual guidance"
+        ],
+        "meaning": "Established paths and trusted teachers have value here. Learn the rules, seek a mentor or lean on shared beliefs."
+      },
+      "reversed": {
+        "keywords": [
+          "rebellion",
+          "nonconformity",
+          "dogma",
+          "questioning rules"
+        ],
+        "meaning": "You are pushing against convention or feeling stifled by rigid doctrine. Decide which traditions still serve you and which you can let go."
+      }
+    },
+    {
+      "id": "the-lovers",
+      "name": "The Lovers",
+      "arcana": "major",
+      "suit": null,
+      "rank": 6,
+      "element": "air",
+      "symbol": "Naked man and woman beneath an angel with a radiant sun",
+      "upright": {
+        "keywords": [
+          "love",
+          "harmony",
+          "union",
+          "values-based choice"
+        ],
+        "meaning": "A meaningful bond or important choice is before you. Choose in line with your true values and the relationship will thrive."
+      },
+      "reversed": {
+        "keywords": [
+          "disharmony",
+          "imbalance",
+          "misaligned values",
+          "temptation"
+        ],
+        "meaning": "A relationship or decision feels out of step with what you truly believe. Be honest about the conflict before it widens."
+      }
+    },
+    {
+      "id": "the-chariot",
+      "name": "The Chariot",
+      "arcana": "major",
+      "suit": null,
+      "rank": 7,
+      "element": "water",
+      "symbol": "Armoured warrior in a chariot drawn by black and white sphinxes",
+      "upright": {
+        "keywords": [
+          "determination",
+          "victory",
+          "control",
+          "momentum"
+        ],
+        "meaning": "Success comes through focus and sheer willpower. Harness opposing forces and drive forward with confidence."
+      },
+      "reversed": {
+        "keywords": [
+          "lack of direction",
+          "aggression",
+          "obstacles",
+          "loss of control"
+        ],
+        "meaning": "You are pulled in different directions or forcing things too hard. Regain your bearings before pushing on."
+      }
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "arcana": "major",
+      "suit": null,
+      "rank": 8,
+      "element": "fire",
+      "symbol": "Woman gently closing a lion’s jaws, infinity symbol overhead",
+      "upright": {
+        "keywords": [
+          "courage",
+          "compassion",
+          "inner strength",
+          "patience"
+        ],
+        "meaning": "Quiet courage will achieve more than force. Meet challenges with patience, gentleness and self-belief."
+      },
+      "reversed": {
+        "keywords": [
+          "self-doubt",
+          "weakness",
+          "insecurity",
+          "raw emotion"
+        ],
+        "meaning": "Fear or doubt is undermining your confidence, or emotions are running unchecked. Reconnect with your inner resilience."
+      }
+    },
+    {
+      "id": "the-hermit",
+      "name": "The Hermit",
+      "arcana": "major",
+      "suit": null,
+      "rank": 9,
+      "element": "earth",
+      "symbol": "Cloaked old man on a peak holding a lantern with a star",
+      "upright": {
+        "keywords": [
+          "introspection",
+          "solitude",
+          "soul-searching",
+          "inner guidance"
+        ],
+        "meaning": "Step back from the noise to find your own answers. Time alone will bring wisdom and clarity."
+      },
+      "reversed": {
+        "keywords": [
+          "isolation",
+          "loneliness",
+          "withdrawal",
+          "avoidance"
+        ],
+        "meaning": "Healthy solitude has become isolation, or you are avoiding necessary reflection. Reach out, or make space to look inward."
+      }
+    },
+    {
+      "id": "wheel-of-fortune",
+      "name": "Wheel of Fortune",
+      "arcana": "major",
+      "suit": null,
+      "rank": 10,
+      "element": "fire",
+      "symbol": "Great wheel with sphinx, snake and Anubis, four winged creatures",
+      "upright": {
+        "keywords": [
+          "cycles",
+          "fate",
+          "turning point",
+          "luck"
+        ],
+        "meaning": "Circumstances are shifting and a new chapter is turning. Go with the change, as fortune is moving in your favour."
+      },
+      "reversed": {
+        "keywords": [
+          "bad luck",
+          "resisting change",
+          "setbacks",
+          "broken cycles"
+        ],
+        "meaning": "Things feel stuck or are turning against you. Accept what you cannot control and look for the lesson in the downturn."
+      }
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "arcana": "major",
+      "suit": null,
+      "rank": 11,
+      "element": "air",
+      "symbol": "Seated figure holding upright sword and balanced scales",
+      "upright": {
+        "keywords": [
+          "fairness",
+          "truth",
+          "law",
+          "accountability"
+        ],
+        "meaning": "Fair outcomes follow honest action. Weigh the facts carefully and accept responsibility for your choices."
+      },
+      "reversed": {
+        "keywords": [
+          "injustice",
+          "dishonesty",
+          "unfairness",
+          "evading blame"
+        ],
+        "meaning": "Something is unbalanced, or someone is avoiding accountability. Look honestly at your part and seek to set things right."
+      }
+    },
+    {
+      "id": "the-hanged-man",
+      "name": "The Hanged Man",
+      "arcana": "major",
+      "suit": null,
+      "rank": 12,
+      "element": "water",
+      "symbol": "Man hanging upside down by one foot from a living tree",
+      "upright": {
+        "keywords": [
+          "surrender",
+          "pause",
+          "new perspective",
+          "letting go"
+        ],
+        "meaning": "Progress comes from stopping rather than pushing. Suspend action, let go and see the situation from a different angle."
+      },
+      "reversed": {
+        "keywords": [
+          "stalling",
+          "needless sacrifice",
+          "indecision",
+          "resistance"
+        ],
+        "meaning": "You are stuck in limbo or sacrificing without purpose. Decide whether to commit to waiting or to move on."
+      }
+    },
+    {
+      "id": "death",
+      "name": "Death",
+      "arcana": "major",
+      "suit": null,
+      "rank": 13,
+      "element": "water",
+      "symbol": "Skeleton in black armour riding a white horse, carrying a banner",
+      "upright": {
+        "keywords": [
+          "endings",
+          "transformation",
+          "transition",
+          "release"
+        ],
+        "meaning": "One chapter is closing so another can begin. Let go of what is finished and allow the transformation to happen."
+      },
+      "reversed": {
+        "keywords": [
+          "resisting change",
+          "stagnation",
+          "fear of endings",
+          "holding on"
+        ],
+        "meaning": "You are clinging to something that has already ended. Releasing it will free you to move forward."
+      }
+    },
+    {
+      "id": "temperance",
+      "name": "Temperance",
+      "arcana": "major",
+      "suit": null,
+      "rank": 14,
+      "element": "fire",
+      "symbol": "Winged angel pouring water between two cups, one foot in a pool",
+      "upright": {
+        "keywords": [
+          "balance",
+          "moderation",
+          "patience",
+          "blending"
+        ],
+        "meaning": "Find the middle way and blend opposing elements calmly. Patience and moderation will bring lasting results."
+      },
+      "reversed": {
+        "keywords": [
+          "excess",
+          "imbalance",
+          "impatience",
+          "discord"
+        ],
+        "meaning": "You are overdoing something or rushing for results. Step back and restore your equilibrium."
+      }
+    },
+    {
+      "id": "the-devil",
+      "name": "The Devil",
+      "arcana": "major",
+      "suit": null,
+      "rank": 15,
+      "element": "earth",
+      "symbol": "Horned beast on a pedestal above a chained naked couple",
+      "upright": {
+        "keywords": [
+          "bondage",
+          "addiction",
+          "materialism",
+          "shadow self"
+        ],
+        "meaning": "You may feel trapped by habits, desires or unhealthy ties. Notice that the chains are looser than they seem."
+      },
+      "reversed": {
+        "keywords": [
+          "release",
+          "breaking free",
+          "detachment",
+          "reclaiming power"
+        ],
+        "meaning": "You are starting to see and break unhealthy patterns. Keep going and reclaim your freedom."
+      }
+    },
+    {
+      "id": "the-tower",
+      "name": "The Tower",
+      "arcana": "major",
+      "suit": null,
+      "rank": 16,
+      "element": "fire",
+      "symbol": "Lightning strikes a tower, crown falling, figures leaping out",
+      "upright": {
+        "keywords": [
+          "upheaval",
+          "sudden change",
+          "revelation",
+          "collapse"
+        ],
+        "meaning": "Something built on false foundations is coming down suddenly. As shocking as it feels, it clears space for the truth."
+      },
+      "reversed": {
+        "keywords": [
+          "averted disaster",
+          "fear of change",
+          "delayed collapse",
+          "inner upheaval"
+        ],
+        "meaning": "You are resisting a necessary shake-up or experiencing it privately. Delaying the fall only prolongs the disruption."
+      }
+    },
+    {
+      "id": "the-star",
+      "name": "The Star",
+      "arcana": "major",
+      "suit": null,
+      "rank": 17,
+      "element": "air",
+      "symbol": "Naked woman pouring water onto land and pool under eight stars",
+      "upright": {
+        "keywords": [
+          "hope",
+          "renewal",
+          "inspiration",
+          "serenity"
+        ],
+        "meaning": "After difficulty comes healing and calm optimism. Trust that you are on the right path and let yourself feel hopeful."
+      },
+      "reversed": {
+        "keywords": [
+          "despair",
+          "discouragement",
+          "lost faith",
+          "disconnection"
+        ],
+        "meaning": "You feel hopeless or cut off from your sense of purpose. Small acts of self-care can rekindle your light."
+      }
+    },
+    {
+      "id": "the-moon",
+      "name": "The Moon",
+      "arcana": "major",
+      "suit": null,
+      "rank": 18,
+      "element": "water",
+      "symbol": "Moon over a path between two towers, dog, wolf and crayfish",
+      "upright": {
+        "keywords": [
+          "illusion",
+          "anxiety",
+          "subconscious",
+          "uncertainty"
+        ],
+        "meaning": "Things are not as they seem and fears may be distorting your view. Move carefully and trust your intuition through the fog."
+      },
+      "reversed": {
+        "keywords": [
+          "clarity emerging",
+          "released fear",
+          "exposed deception",
+          "confusion lifting"
+        ],
+        "meaning": "Confusion is clearing and hidden truths are surfacing. Face what is revealed rather than slipping back into worry."
+      }
+    },
+    {
+      "id": "the-sun",
+      "name": "The Sun",
+      "arcana": "major",
+      "suit": null,
+      "rank": 19,
+      "element": "fire",
+      "symbol": "Naked child on a white horse beneath a bright sun, sunflowers behind",
+      "upright": {
+        "keywords": [
+          "joy",
+          "success",
+          "vitality",
+          "positivity"
+        ],
+        "meaning": "Warmth, confidence and success shine on you. Enjoy the moment and share your happiness freely."
+      },
+      "reversed": {
+        "keywords": [
+          "dimmed joy",
+          "temporary sadness",
+          "overconfidence",
+          "delayed success"
+        ],
+        "meaning": "Your optimism is clouded or success is slower than hoped. The light is still there; you just need to reconnect with it."
+      }
+    },
+    {
+      "id": "judgement",
+      "name": "Judgement",
+      "arcana": "major",
+      "suit": null,
+      "rank": 20,
+      "element": "fire",
+      "symbol": "Angel blowing a trumpet as figures rise from coffins",
+      "upright": {
+        "keywords": [
+          "rebirth",
+          "awakening",
+          "reckoning",
+          "inner calling"
+        ],
+        "meaning": "A moment of reckoning invites you to rise to a higher calling. Reflect honestly on the past and answer the call."
+      },
+      "reversed": {
+        "keywords": [
+          "self-criticism",
+          "self-doubt",
+          "ignoring the call",
+          "refusing lessons"
+        ],
+        "meaning": "Harsh self-judgement or fear is stopping you moving on. Forgive yourself and listen to what is calling you."
+      }
+    },
+    {
+      "id": "the-world",
+      "name": "The World",
+      "arcana": "major",
+      "suit": null,
+      "rank": 21,
+      "element": "earth",
+      "symbol": "Dancer in a laurel wreath, four creatures at the corners",
+      "upright": {
+        "keywords": [
+          "completion",
+          "fulfilment",
+          "integration",
+          "accomplishment"
+        ],
+        "meaning": "A major cycle has come to a successful close. Celebrate what you have achieved before beginning anew."
+      },
+      "reversed": {
+        "keywords": [
+          "incompletion",
+          "lack of closure",
+          "shortcuts",
+          "unfinished business"
+        ],
+        "meaning": "Something remains unfinished, leaving you unable to move on. Tie up the loose ends to find closure."
+      }
+    },
+    {
+      "id": "ace-of-wands",
+      "name": "Ace of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 1,
+      "element": "fire",
+      "symbol": "Hand from a cloud holding a sprouting wand",
+      "upright": {
+        "keywords": [
+          "inspiration",
+          "creative spark",
+          "potential",
+          "new venture"
+        ],
+        "meaning": "A burst of creative energy or a new idea is arriving. Seize it while the spark is fresh."
+      },
+      "reversed": {
+        "keywords": [
+          "delays",
+          "lack of motivation",
+          "false start",
+          "creative block"
+        ],
+        "meaning": "Your enthusiasm is fizzling or a project keeps stalling. Find what truly excites you before forcing it."
+      }
+    },
+    {
+      "id": "two-of-wands",
+      "name": "Two of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 2,
+      "element": "fire",
+      "symbol": "Man holding a globe, looking out from castle battlements",
+      "upright": {
+        "keywords": [
+          "planning",
+          "future vision",
+          "decisions",
+          "discovery"
+        ],
+        "meaning": "You have a view of the wider world and must plan your next move. Map out your options and commit to a direction."
+      },
+      "reversed": {
+        "keywords": [
+          "fear of unknown",
+          "poor planning",
+          "playing safe",
+          "restlessness"
+        ],
+        "meaning": "You are hesitating to leave familiar ground or have not planned properly. Weigh up the risk honestly."
+      }
+    },
+    {
+      "id": "three-of-wands",
+      "name": "Three of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 3,
+      "element": "fire",
+      "symbol": "Figure on a cliff watching ships sail out to sea",
+      "upright": {
+        "keywords": [
+          "expansion",
+          "foresight",
+          "progress",
+          "overseas opportunity"
+        ],
+        "meaning": "Your early efforts are paying off and new horizons are opening. Look ahead and prepare for growth."
+      },
+      "reversed": {
+        "keywords": [
+          "setbacks",
+          "frustration",
+          "limited vision",
+          "unexpected delays"
+        ],
+        "meaning": "Plans are slower than expected or you lack the bigger picture. Adjust your expectations and regroup."
+      }
+    },
+    {
+      "id": "four-of-wands",
+      "name": "Four of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 4,
+      "element": "fire",
+      "symbol": "Couple celebrating beneath a garland held by four wands",
+      "upright": {
+        "keywords": [
+          "celebration",
+          "homecoming",
+          "community",
+          "milestone"
+        ],
+        "meaning": "A happy milestone or joyful gathering is at hand. Celebrate with the people who support you."
+      },
+      "reversed": {
+        "keywords": [
+          "instability at home",
+          "cancelled plans",
+          "transition",
+          "lack of support"
+        ],
+        "meaning": "Home or community feels unsettled, or a celebration falls through. Look for stability in smaller moments."
+      }
+    },
+    {
+      "id": "five-of-wands",
+      "name": "Five of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 5,
+      "element": "fire",
+      "symbol": "Five young men brandishing wands in a chaotic scuffle",
+      "upright": {
+        "keywords": [
+          "competition",
+          "conflict",
+          "rivalry",
+          "tension"
+        ],
+        "meaning": "You face clashing opinions or friendly competition. Use the friction to sharpen your ideas rather than to fight."
+      },
+      "reversed": {
+        "keywords": [
+          "avoiding conflict",
+          "resolution",
+          "inner conflict",
+          "truce"
+        ],
+        "meaning": "Tensions are easing or you are dodging a necessary disagreement. Address the issue openly to settle it."
+      }
+    },
+    {
+      "id": "six-of-wands",
+      "name": "Six of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 6,
+      "element": "fire",
+      "symbol": "Rider crowned with laurels, parading through a crowd",
+      "upright": {
+        "keywords": [
+          "victory",
+          "public recognition",
+          "acclaim",
+          "self-confidence"
+        ],
+        "meaning": "Your efforts are being noticed and praised. Accept the recognition and enjoy your success."
+      },
+      "reversed": {
+        "keywords": [
+          "ego",
+          "fall from grace",
+          "lack of recognition",
+          "private achievement"
+        ],
+        "meaning": "Praise has gone to your head or is not coming at all. Value your achievements without needing applause."
+      }
+    },
+    {
+      "id": "seven-of-wands",
+      "name": "Seven of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 7,
+      "element": "fire",
+      "symbol": "Man on high ground defending against six raised wands",
+      "upright": {
+        "keywords": [
+          "defending ground",
+          "perseverance",
+          "standing firm",
+          "challenge"
+        ],
+        "meaning": "You are under pressure but hold the advantage. Stand your ground and defend what matters."
+      },
+      "reversed": {
+        "keywords": [
+          "overwhelmed",
+          "giving up",
+          "exhaustion",
+          "yielding"
+        ],
+        "meaning": "The pressure feels too much and you are tempted to surrender. Choose which battles are truly worth fighting."
+      }
+    },
+    {
+      "id": "eight-of-wands",
+      "name": "Eight of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 8,
+      "element": "fire",
+      "symbol": "Eight wands flying through open sky over a landscape",
+      "upright": {
+        "keywords": [
+          "swift action",
+          "movement",
+          "rapid news",
+          "travel"
+        ],
+        "meaning": "Events are moving quickly and progress is fast. Act decisively and ride the momentum."
+      },
+      "reversed": {
+        "keywords": [
+          "slowdown",
+          "waiting",
+          "haste",
+          "miscommunication"
+        ],
+        "meaning": "Things are stalled or you are rushing into mistakes. Pause and get the timing right."
+      }
+    },
+    {
+      "id": "nine-of-wands",
+      "name": "Nine of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 9,
+      "element": "fire",
+      "symbol": "Bandaged man leaning on a wand, eight wands behind him",
+      "upright": {
+        "keywords": [
+          "resilience",
+          "last stand",
+          "persistence",
+          "boundaries"
+        ],
+        "meaning": "You are tired but close to the finish line. Hold on a little longer and protect what you have built."
+      },
+      "reversed": {
+        "keywords": [
+          "paranoia",
+          "fatigue",
+          "defensiveness",
+          "burnout"
+        ],
+        "meaning": "You are worn down or guarding against threats that may not exist. Rest and ask for help."
+      }
+    },
+    {
+      "id": "ten-of-wands",
+      "name": "Ten of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 10,
+      "element": "fire",
+      "symbol": "Man struggling to carry a heavy bundle of ten wands",
+      "upright": {
+        "keywords": [
+          "burden",
+          "overload",
+          "responsibility",
+          "hard work"
+        ],
+        "meaning": "You have taken on too much and it is weighing you down. Push through, but consider what you can delegate."
+      },
+      "reversed": {
+        "keywords": [
+          "unburdening",
+          "delegation",
+          "collapse",
+          "release of duties"
+        ],
+        "meaning": "You are finally putting down loads that are not yours, or are close to breaking. Lighten your load now."
+      }
+    },
+    {
+      "id": "page-of-wands",
+      "name": "Page of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 11,
+      "element": "fire",
+      "symbol": "Young man in a desert gazing at a sprouting wand",
+      "upright": {
+        "keywords": [
+          "enthusiasm",
+          "exploration",
+          "free spirit",
+          "exciting news"
+        ],
+        "meaning": "A curious, adventurous energy invites you to explore. Say yes to a new idea or message that excites you."
+      },
+      "reversed": {
+        "keywords": [
+          "immaturity",
+          "hasty ideas",
+          "lack of direction",
+          "bad news"
+        ],
+        "meaning": "Ideas are flaring up and dying out just as fast. Ground your enthusiasm with a plan."
+      }
+    },
+    {
+      "id": "knight-of-wands",
+      "name": "Knight of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 12,
+      "element": "fire",
+      "symbol": "Knight on a rearing horse charging with a wand",
+      "upright": {
+        "keywords": [
+          "adventure",
+          "passion",
+          "impulsiveness",
+          "bold action"
+        ],
+        "meaning": "Charge ahead with energy and confidence. This is a time for bold, passionate action."
+      },
+      "reversed": {
+        "keywords": [
+          "recklessness",
+          "impatience",
+          "scattered energy",
+          "frustration"
+        ],
+        "meaning": "You are rushing headlong and burning out. Slow down long enough to aim properly."
+      }
+    },
+    {
+      "id": "queen-of-wands",
+      "name": "Queen of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 13,
+      "element": "fire",
+      "symbol": "Queen on a lion throne holding a sunflower, black cat at feet",
+      "upright": {
+        "keywords": [
+          "confidence",
+          "warmth",
+          "determination",
+          "vibrancy"
+        ],
+        "meaning": "Radiate confidence and warmth to inspire those around you. Be courageous and own your power."
+      },
+      "reversed": {
+        "keywords": [
+          "jealousy",
+          "insecurity",
+          "demanding",
+          "self-absorption"
+        ],
+        "meaning": "Insecurity is making you possessive or demanding. Reconnect with your own sense of self-worth."
+      }
+    },
+    {
+      "id": "king-of-wands",
+      "name": "King of Wands",
+      "arcana": "minor",
+      "suit": "wands",
+      "rank": 14,
+      "element": "fire",
+      "symbol": "King on a throne decorated with lions and salamanders",
+      "upright": {
+        "keywords": [
+          "vision",
+          "entrepreneurship",
+          "natural leader",
+          "charisma"
+        ],
+        "meaning": "You have the vision to lead and inspire others. Take bold, big-picture decisions and see them through."
+      },
+      "reversed": {
+        "keywords": [
+          "impulsive leadership",
+          "arrogance",
+          "high expectations",
+          "ruthlessness"
+        ],
+        "meaning": "Your drive is tipping into arrogance or unrealistic demands. Lead by example rather than force."
+      }
+    },
+    {
+      "id": "ace-of-cups",
+      "name": "Ace of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 1,
+      "element": "water",
+      "symbol": "Hand from a cloud holding an overflowing cup, dove above",
+      "upright": {
+        "keywords": [
+          "new love",
+          "compassion",
+          "emotional awakening",
+          "overflowing feelings"
+        ],
+        "meaning": "A fresh wave of love or emotional fulfilment is beginning. Open your heart and let it flow."
+      },
+      "reversed": {
+        "keywords": [
+          "emotional blockage",
+          "repressed feelings",
+          "emptiness",
+          "self-love needed"
+        ],
+        "meaning": "You are holding back feelings or feeling emotionally drained. Start by being kinder to yourself."
+      }
+    },
+    {
+      "id": "two-of-cups",
+      "name": "Two of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 2,
+      "element": "water",
+      "symbol": "Man and woman exchanging cups beneath a winged lion’s head",
+      "upright": {
+        "keywords": [
+          "partnership",
+          "mutual attraction",
+          "connection",
+          "unity"
+        ],
+        "meaning": "A balanced, mutual bond is forming. Meet the other person halfway and honour the connection."
+      },
+      "reversed": {
+        "keywords": [
+          "breakup",
+          "imbalance",
+          "mistrust",
+          "broken communication"
+        ],
+        "meaning": "A relationship feels one-sided or strained. Talk openly to restore equality."
+      }
+    },
+    {
+      "id": "three-of-cups",
+      "name": "Three of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 3,
+      "element": "water",
+      "symbol": "Three women dancing with raised cups in a harvest",
+      "upright": {
+        "keywords": [
+          "friendship",
+          "celebration",
+          "sisterhood",
+          "social joy"
+        ],
+        "meaning": "Good times with friends lift your spirits. Gather your people and celebrate together."
+      },
+      "reversed": {
+        "keywords": [
+          "overindulgence",
+          "gossip",
+          "isolation",
+          "third party"
+        ],
+        "meaning": "Socialising has turned excessive or friendships feel strained. Watch for gossip or interference."
+      }
+    },
+    {
+      "id": "four-of-cups",
+      "name": "Four of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 4,
+      "element": "water",
+      "symbol": "Seated man under a tree ignoring a cup offered from a cloud",
+      "upright": {
+        "keywords": [
+          "apathy",
+          "contemplation",
+          "missed offers",
+          "reevaluation"
+        ],
+        "meaning": "You are so caught up in dissatisfaction that you may miss a new offer. Look up and notice what is being given."
+      },
+      "reversed": {
+        "keywords": [
+          "renewed interest",
+          "seizing opportunity",
+          "withdrawal",
+          "awareness"
+        ],
+        "meaning": "You are coming out of a slump and ready to engage again. Say yes to what you previously overlooked."
+      }
+    },
+    {
+      "id": "five-of-cups",
+      "name": "Five of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 5,
+      "element": "water",
+      "symbol": "Cloaked figure mourning three spilled cups, two still upright",
+      "upright": {
+        "keywords": [
+          "grief",
+          "regret",
+          "loss",
+          "disappointment"
+        ],
+        "meaning": "You are focused on what has been lost. Grieve, but remember that not everything is gone."
+      },
+      "reversed": {
+        "keywords": [
+          "acceptance",
+          "moving on",
+          "forgiveness",
+          "recovery"
+        ],
+        "meaning": "You are beginning to accept the loss and look forward. Turn round and pick up what remains."
+      }
+    },
+    {
+      "id": "six-of-cups",
+      "name": "Six of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 6,
+      "element": "water",
+      "symbol": "Child offering a cup of flowers to a younger child",
+      "upright": {
+        "keywords": [
+          "nostalgia",
+          "childhood memories",
+          "innocence",
+          "kindness"
+        ],
+        "meaning": "Happy memories or simple acts of kindness bring comfort. Reconnect with the joy of the past."
+      },
+      "reversed": {
+        "keywords": [
+          "stuck in past",
+          "rose-tinted view",
+          "leaving home",
+          "naivety"
+        ],
+        "meaning": "You are idealising the past at the expense of the present. Bring what you have learnt into today."
+      }
+    },
+    {
+      "id": "seven-of-cups",
+      "name": "Seven of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 7,
+      "element": "water",
+      "symbol": "Figure facing seven cups in clouds, each holding a vision",
+      "upright": {
+        "keywords": [
+          "choices",
+          "illusion",
+          "fantasy",
+          "wishful thinking"
+        ],
+        "meaning": "Many tempting options lie before you but not all are real. Look closely before you choose."
+      },
+      "reversed": {
+        "keywords": [
+          "clarity",
+          "decisiveness",
+          "alignment",
+          "reality check"
+        ],
+        "meaning": "The fog of options is clearing. Commit to the one that matches your values."
+      }
+    },
+    {
+      "id": "eight-of-cups",
+      "name": "Eight of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 8,
+      "element": "water",
+      "symbol": "Figure walking away from eight stacked cups at night",
+      "upright": {
+        "keywords": [
+          "walking away",
+          "disillusionment",
+          "seeking deeper meaning",
+          "abandonment"
+        ],
+        "meaning": "Something no longer fulfils you, so it is time to move on. Leave with courage in search of something deeper."
+      },
+      "reversed": {
+        "keywords": [
+          "fear of change",
+          "aimless drifting",
+          "staying too long",
+          "trying again"
+        ],
+        "meaning": "You know you should leave but are afraid to go, or you are drifting without purpose. Be honest about what you really want."
+      }
+    },
+    {
+      "id": "nine-of-cups",
+      "name": "Nine of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 9,
+      "element": "water",
+      "symbol": "Contented man seated, arms folded, nine cups arranged behind",
+      "upright": {
+        "keywords": [
+          "contentment",
+          "wishes granted",
+          "satisfaction",
+          "gratitude"
+        ],
+        "meaning": "Your wish card has appeared, and emotional satisfaction is within reach. Enjoy it and be grateful."
+      },
+      "reversed": {
+        "keywords": [
+          "smugness",
+          "dissatisfaction",
+          "materialism",
+          "unfulfilled wishes"
+        ],
+        "meaning": "What you wished for has not brought the happiness expected. Look for fulfilment inside rather than outside."
+      }
+    },
+    {
+      "id": "ten-of-cups",
+      "name": "Ten of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 10,
+      "element": "water",
+      "symbol": "Family beneath a rainbow of ten cups, children dancing",
+      "upright": {
+        "keywords": [
+          "harmony",
+          "family",
+          "emotional fulfilment",
+          "happy home"
+        ],
+        "meaning": "Lasting happiness and harmony in love or family are yours. Cherish those closest to you."
+      },
+      "reversed": {
+        "keywords": [
+          "family conflict",
+          "broken home",
+          "disconnection",
+          "misaligned values"
+        ],
+        "meaning": "Home life feels strained or disconnected. Work on open communication to rebuild harmony."
+      }
+    },
+    {
+      "id": "page-of-cups",
+      "name": "Page of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 11,
+      "element": "water",
+      "symbol": "Young man gazing at a fish leaping from his cup",
+      "upright": {
+        "keywords": [
+          "creative opportunity",
+          "curiosity",
+          "intuitive message",
+          "sensitivity"
+        ],
+        "meaning": "An unexpected emotional message or creative idea surprises you. Stay open, curious and playful."
+      },
+      "reversed": {
+        "keywords": [
+          "emotional immaturity",
+          "creative block",
+          "insecurity",
+          "escapism"
+        ],
+        "meaning": "Feelings are running childish or a creative idea will not come. Face your emotions honestly."
+      }
+    },
+    {
+      "id": "knight-of-cups",
+      "name": "Knight of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 12,
+      "element": "water",
+      "symbol": "Knight riding slowly forward, holding out a cup",
+      "upright": {
+        "keywords": [
+          "romance",
+          "charm",
+          "following the heart",
+          "invitation"
+        ],
+        "meaning": "An offer of love or a creative proposal is coming. Follow your heart with grace."
+      },
+      "reversed": {
+        "keywords": [
+          "moodiness",
+          "unrealistic",
+          "jealousy",
+          "disappointment"
+        ],
+        "meaning": "Romantic ideals are clashing with reality, or moods are swinging. Keep your feet on the ground."
+      }
+    },
+    {
+      "id": "queen-of-cups",
+      "name": "Queen of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 13,
+      "element": "water",
+      "symbol": "Queen on a seashore throne gazing at an ornate lidded cup",
+      "upright": {
+        "keywords": [
+          "emotional security",
+          "intuitive",
+          "compassionate",
+          "calm"
+        ],
+        "meaning": "Lead with empathy and emotional intelligence. Trust your intuition and care for others without losing yourself."
+      },
+      "reversed": {
+        "keywords": [
+          "codependency",
+          "insecurity",
+          "emotional overwhelm",
+          "martyrdom"
+        ],
+        "meaning": "You are absorbing others’ feelings and losing your own. Set emotional boundaries."
+      }
+    },
+    {
+      "id": "king-of-cups",
+      "name": "King of Cups",
+      "arcana": "minor",
+      "suit": "cups",
+      "rank": 14,
+      "element": "water",
+      "symbol": "King on a throne floating in a choppy sea, holding a cup",
+      "upright": {
+        "keywords": [
+          "emotional balance",
+          "diplomacy",
+          "composure",
+          "wise counsel"
+        ],
+        "meaning": "Stay calm and balanced even when emotions run high. Offer steady, compassionate guidance."
+      },
+      "reversed": {
+        "keywords": [
+          "volatility",
+          "manipulation",
+          "emotional coldness",
+          "repression"
+        ],
+        "meaning": "Emotions are being suppressed or used to control others. Find a healthier way to express them."
+      }
+    },
+    {
+      "id": "ace-of-swords",
+      "name": "Ace of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 1,
+      "element": "air",
+      "symbol": "Hand from a cloud gripping a crowned upright sword",
+      "upright": {
+        "keywords": [
+          "breakthrough",
+          "clarity",
+          "truth",
+          "mental force"
+        ],
+        "meaning": "A moment of clarity cuts through confusion. Speak the truth and act on new insight."
+      },
+      "reversed": {
+        "keywords": [
+          "confusion",
+          "clouded judgement",
+          "misinformation",
+          "harsh words"
+        ],
+        "meaning": "Your thinking is muddled or your words are too sharp. Gather the facts before you speak."
+      }
+    },
+    {
+      "id": "two-of-swords",
+      "name": "Two of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 2,
+      "element": "air",
+      "symbol": "Blindfolded woman holding two crossed swords, sea behind",
+      "upright": {
+        "keywords": [
+          "stalemate",
+          "difficult choice",
+          "denial",
+          "avoidance"
+        ],
+        "meaning": "You are avoiding a decision by blocking out information. Remove the blindfold and weigh your options."
+      },
+      "reversed": {
+        "keywords": [
+          "information overload",
+          "indecision",
+          "lesser evil",
+          "truth revealed"
+        ],
+        "meaning": "Hidden facts are emerging and you cannot sit on the fence any longer. Make the choice."
+      }
+    },
+    {
+      "id": "three-of-swords",
+      "name": "Three of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 3,
+      "element": "air",
+      "symbol": "Heart pierced by three swords beneath grey rain clouds",
+      "upright": {
+        "keywords": [
+          "heartbreak",
+          "sorrow",
+          "emotional pain",
+          "grief"
+        ],
+        "meaning": "A painful truth or loss has hurt you deeply. Allow yourself to feel it so you can heal."
+      },
+      "reversed": {
+        "keywords": [
+          "healing",
+          "releasing pain",
+          "optimism",
+          "forgiveness"
+        ],
+        "meaning": "You are starting to recover from hurt. Let go of the pain rather than replaying it."
+      }
+    },
+    {
+      "id": "four-of-swords",
+      "name": "Four of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 4,
+      "element": "air",
+      "symbol": "Knight effigy lying on a tomb, three swords above",
+      "upright": {
+        "keywords": [
+          "rest",
+          "recuperation",
+          "contemplation",
+          "retreat"
+        ],
+        "meaning": "Your mind needs rest after strain. Take time out to recover before acting."
+      },
+      "reversed": {
+        "keywords": [
+          "restlessness",
+          "burnout",
+          "stagnation",
+          "reawakening"
+        ],
+        "meaning": "You are pushing on without rest, or ready to rejoin the world. Do not ignore the signs of exhaustion."
+      }
+    },
+    {
+      "id": "five-of-swords",
+      "name": "Five of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 5,
+      "element": "air",
+      "symbol": "Smirking man gathering swords as two defeated figures walk away",
+      "upright": {
+        "keywords": [
+          "conflict",
+          "hollow victory",
+          "betrayal",
+          "winning at all costs"
+        ],
+        "meaning": "Winning this fight may cost more than it gains. Ask whether being right is worth the damage."
+      },
+      "reversed": {
+        "keywords": [
+          "reconciliation",
+          "making amends",
+          "past resentment",
+          "walking away"
+        ],
+        "meaning": "You are ready to let go of a quarrel or to make peace. Swallow your pride and move on."
+      }
+    },
+    {
+      "id": "six-of-swords",
+      "name": "Six of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 6,
+      "element": "air",
+      "symbol": "Ferryman rowing a hunched woman and child, six swords in boat",
+      "upright": {
+        "keywords": [
+          "transition",
+          "moving on",
+          "leaving behind",
+          "calmer waters"
+        ],
+        "meaning": "You are leaving a difficult time behind for calmer ground. The journey is sad but necessary."
+      },
+      "reversed": {
+        "keywords": [
+          "unfinished business",
+          "resisting transition",
+          "baggage",
+          "stuck"
+        ],
+        "meaning": "You cannot move on, or carry old problems with you. Deal with what you are taking along."
+      }
+    },
+    {
+      "id": "seven-of-swords",
+      "name": "Seven of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 7,
+      "element": "air",
+      "symbol": "Man sneaking away from a camp carrying five swords",
+      "upright": {
+        "keywords": [
+          "deception",
+          "stealth",
+          "strategy",
+          "getting away with it"
+        ],
+        "meaning": "Someone may be acting dishonestly, possibly you. Be strategic, but stay honest."
+      },
+      "reversed": {
+        "keywords": [
+          "confession",
+          "conscience",
+          "exposed lies",
+          "coming clean"
+        ],
+        "meaning": "Deceit is coming to light or your conscience is speaking up. Own your actions now."
+      }
+    },
+    {
+      "id": "eight-of-swords",
+      "name": "Eight of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 8,
+      "element": "air",
+      "symbol": "Bound, blindfolded woman surrounded by eight swords",
+      "upright": {
+        "keywords": [
+          "restriction",
+          "trapped",
+          "victim mentality",
+          "self-imposed limits"
+        ],
+        "meaning": "You feel trapped, but the bonds are looser than you think. Change your thinking to find a way out."
+      },
+      "reversed": {
+        "keywords": [
+          "freedom",
+          "self-acceptance",
+          "new perspective",
+          "escape"
+        ],
+        "meaning": "You are realising that you have the power to free yourself. Take the first step out."
+      }
+    },
+    {
+      "id": "nine-of-swords",
+      "name": "Nine of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 9,
+      "element": "air",
+      "symbol": "Figure sitting up in bed, head in hands, nine swords on wall",
+      "upright": {
+        "keywords": [
+          "anxiety",
+          "nightmares",
+          "worry",
+          "despair"
+        ],
+        "meaning": "Fears are keeping you awake and magnifying problems. Share your worries; they are often smaller in daylight."
+      },
+      "reversed": {
+        "keywords": [
+          "hope",
+          "reaching out",
+          "inner turmoil",
+          "deep-seated fears"
+        ],
+        "meaning": "Anxiety is either easing or has become entrenched. Seek support rather than suffering alone."
+      }
+    },
+    {
+      "id": "ten-of-swords",
+      "name": "Ten of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 10,
+      "element": "air",
+      "symbol": "Figure lying face down, pierced by ten swords at dusk",
+      "upright": {
+        "keywords": [
+          "rock bottom",
+          "painful ending",
+          "betrayal",
+          "defeat"
+        ],
+        "meaning": "A painful ending has reached its lowest point. It cannot get worse, so the only way now is up."
+      },
+      "reversed": {
+        "keywords": [
+          "recovery",
+          "regeneration",
+          "resisting the end",
+          "survival"
+        ],
+        "meaning": "You are slowly rising from a crisis. Let the old situation finish so you can heal."
+      }
+    },
+    {
+      "id": "page-of-swords",
+      "name": "Page of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 11,
+      "element": "air",
+      "symbol": "Alert youth holding a sword on windswept high ground",
+      "upright": {
+        "keywords": [
+          "curiosity",
+          "new ideas",
+          "mental energy",
+          "vigilance"
+        ],
+        "meaning": "Your sharp, curious mind is hungry to learn. Ask questions and stay alert."
+      },
+      "reversed": {
+        "keywords": [
+          "gossip",
+          "all talk",
+          "deception",
+          "hasty words"
+        ],
+        "meaning": "Words are flying without thought or substance. Think before you speak."
+      }
+    },
+    {
+      "id": "knight-of-swords",
+      "name": "Knight of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 12,
+      "element": "air",
+      "symbol": "Knight charging at full speed, sword raised, storm clouds",
+      "upright": {
+        "keywords": [
+          "ambition",
+          "fast-thinking",
+          "drive",
+          "assertiveness"
+        ],
+        "meaning": "Charge towards your goal with focus and conviction. Act quickly and decisively."
+      },
+      "reversed": {
+        "keywords": [
+          "tactlessness",
+          "impulsive",
+          "burnout",
+          "unfocused"
+        ],
+        "meaning": "You are rushing in without thought and trampling others. Slow down and consider consequences."
+      }
+    },
+    {
+      "id": "queen-of-swords",
+      "name": "Queen of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 13,
+      "element": "air",
+      "symbol": "Stern queen in profile, sword upright, hand extended",
+      "upright": {
+        "keywords": [
+          "independence",
+          "clear boundaries",
+          "direct communication",
+          "perceptive"
+        ],
+        "meaning": "Use clear thinking and honest words to cut through confusion. Be independent and fair."
+      },
+      "reversed": {
+        "keywords": [
+          "coldness",
+          "cruelty",
+          "bitterness",
+          "harsh judgement"
+        ],
+        "meaning": "Past hurt is making you cold or overly critical. Balance honesty with compassion."
+      }
+    },
+    {
+      "id": "king-of-swords",
+      "name": "King of Swords",
+      "arcana": "minor",
+      "suit": "swords",
+      "rank": 14,
+      "element": "air",
+      "symbol": "King facing forward on a throne holding an upright sword",
+      "upright": {
+        "keywords": [
+          "intellectual power",
+          "authority",
+          "truth",
+          "ethical judgement"
+        ],
+        "meaning": "Lead with logic, integrity and clear principles. Make decisions based on facts, not feelings."
+      },
+      "reversed": {
+        "keywords": [
+          "abuse of power",
+          "manipulation",
+          "cold logic",
+          "tyrannical"
+        ],
+        "meaning": "Intellect is being used to dominate or deceive. Use your authority responsibly."
+      }
+    },
+    {
+      "id": "ace-of-pentacles",
+      "name": "Ace of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 1,
+      "element": "earth",
+      "symbol": "Hand from a cloud holding a pentacle over a garden",
+      "upright": {
+        "keywords": [
+          "opportunity",
+          "prosperity",
+          "new job",
+          "manifestation"
+        ],
+        "meaning": "A new financial or practical opportunity is arriving. Plant the seed and nurture it carefully."
+      },
+      "reversed": {
+        "keywords": [
+          "lost opportunity",
+          "poor planning",
+          "lack of foresight",
+          "scarcity"
+        ],
+        "meaning": "A chance may slip away through poor planning. Get your foundations right first."
+      }
+    },
+    {
+      "id": "two-of-pentacles",
+      "name": "Two of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 2,
+      "element": "earth",
+      "symbol": "Juggler balancing two pentacles in an infinity loop, ships behind",
+      "upright": {
+        "keywords": [
+          "juggling priorities",
+          "adaptability",
+          "time management",
+          "flexibility"
+        ],
+        "meaning": "You are balancing several demands at once. Stay flexible and keep everything moving."
+      },
+      "reversed": {
+        "keywords": [
+          "overwhelm",
+          "disorganisation",
+          "overcommitted",
+          "financial disarray"
+        ],
+        "meaning": "You are dropping balls by taking on too much. Prioritise and say no where you can."
+      }
+    },
+    {
+      "id": "three-of-pentacles",
+      "name": "Three of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 3,
+      "element": "earth",
+      "symbol": "Stonemason working in a cathedral, consulting two figures",
+      "upright": {
+        "keywords": [
+          "teamwork",
+          "collaboration",
+          "craftsmanship",
+          "learning"
+        ],
+        "meaning": "Your skills shine when combined with others. Work together and build something solid."
+      },
+      "reversed": {
+        "keywords": [
+          "disharmony",
+          "misalignment",
+          "poor teamwork",
+          "mediocre work"
+        ],
+        "meaning": "A team is not pulling together or the work lacks quality. Clarify roles and standards."
+      }
+    },
+    {
+      "id": "four-of-pentacles",
+      "name": "Four of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 4,
+      "element": "earth",
+      "symbol": "Seated man clutching a pentacle, two under feet, one on head",
+      "upright": {
+        "keywords": [
+          "saving",
+          "security",
+          "control",
+          "conservatism"
+        ],
+        "meaning": "You are protecting what you have worked for. Saving is wise, but do not grip too tightly."
+      },
+      "reversed": {
+        "keywords": [
+          "greed",
+          "materialism",
+          "over-spending",
+          "letting go"
+        ],
+        "meaning": "You are either hoarding out of fear or spending carelessly. Find a healthy middle ground."
+      }
+    },
+    {
+      "id": "five-of-pentacles",
+      "name": "Five of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 5,
+      "element": "earth",
+      "symbol": "Two ragged figures in snow passing a lit church window",
+      "upright": {
+        "keywords": [
+          "hardship",
+          "poverty",
+          "isolation",
+          "worry"
+        ],
+        "meaning": "Money troubles or exclusion leave you feeling out in the cold. Help is nearer than you think, so ask for it."
+      },
+      "reversed": {
+        "keywords": [
+          "recovery from loss",
+          "spiritual poverty",
+          "improvement",
+          "accepting help"
+        ],
+        "meaning": "The worst of a hard time is passing. Accept support and rebuild step by step."
+      }
+    },
+    {
+      "id": "six-of-pentacles",
+      "name": "Six of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 6,
+      "element": "earth",
+      "symbol": "Merchant with scales giving coins to two kneeling beggars",
+      "upright": {
+        "keywords": [
+          "generosity",
+          "charity",
+          "giving and receiving",
+          "sharing wealth"
+        ],
+        "meaning": "Resources are flowing between giving and receiving. Share what you can and accept help gracefully."
+      },
+      "reversed": {
+        "keywords": [
+          "strings attached",
+          "debt",
+          "one-sided charity",
+          "self-care"
+        ],
+        "meaning": "Generosity comes with conditions, or you are giving too much. Check the balance of the exchange."
+      }
+    },
+    {
+      "id": "seven-of-pentacles",
+      "name": "Seven of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 7,
+      "element": "earth",
+      "symbol": "Farmer resting on a hoe, gazing at a pentacle bush",
+      "upright": {
+        "keywords": [
+          "patience",
+          "long-term view",
+          "investment",
+          "perseverance"
+        ],
+        "meaning": "Your hard work is growing but needs more time. Assess progress and keep investing."
+      },
+      "reversed": {
+        "keywords": [
+          "impatience",
+          "little reward",
+          "wasted effort",
+          "lack of growth"
+        ],
+        "meaning": "Effort is not paying off as hoped. Decide whether to change approach or cut your losses."
+      }
+    },
+    {
+      "id": "eight-of-pentacles",
+      "name": "Eight of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 8,
+      "element": "earth",
+      "symbol": "Craftsman carving pentacles at a workbench, finished ones displayed",
+      "upright": {
+        "keywords": [
+          "diligence",
+          "mastery",
+          "apprenticeship",
+          "attention to detail"
+        ],
+        "meaning": "Focused practice is building real skill. Commit to the craft and refine your work."
+      },
+      "reversed": {
+        "keywords": [
+          "perfectionism",
+          "lack of focus",
+          "shortcuts",
+          "misdirected effort"
+        ],
+        "meaning": "You are cutting corners or obsessing over details. Re-focus on the work that matters."
+      }
+    },
+    {
+      "id": "nine-of-pentacles",
+      "name": "Nine of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 9,
+      "element": "earth",
+      "symbol": "Elegant woman in a vineyard with a falcon on her glove",
+      "upright": {
+        "keywords": [
+          "independence",
+          "luxury",
+          "self-sufficiency",
+          "financial reward"
+        ],
+        "meaning": "Your hard work has brought comfort and independence. Enjoy the rewards you have earned."
+      },
+      "reversed": {
+        "keywords": [
+          "over-investment in work",
+          "financial setback",
+          "superficiality",
+          "dependence"
+        ],
+        "meaning": "Independence feels fragile or success feels hollow. Look at what truly sustains you."
+      }
+    },
+    {
+      "id": "ten-of-pentacles",
+      "name": "Ten of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 10,
+      "element": "earth",
+      "symbol": "Elderly man with family and dogs beneath an archway",
+      "upright": {
+        "keywords": [
+          "legacy",
+          "inheritance",
+          "family wealth",
+          "long-term success"
+        ],
+        "meaning": "Lasting wealth and security reach beyond you to family and future generations. Build something enduring."
+      },
+      "reversed": {
+        "keywords": [
+          "family disputes",
+          "financial failure",
+          "fleeting success",
+          "lost inheritance"
+        ],
+        "meaning": "Money or legacy is causing tension within the family. Resolve disputes before they become lasting."
+      }
+    },
+    {
+      "id": "page-of-pentacles",
+      "name": "Page of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 11,
+      "element": "earth",
+      "symbol": "Young man in a field studying a pentacle held aloft",
+      "upright": {
+        "keywords": [
+          "ambition",
+          "studiousness",
+          "manifestation",
+          "practical goals"
+        ],
+        "meaning": "A practical new opportunity to learn or build is opening up. Set a goal and study diligently."
+      },
+      "reversed": {
+        "keywords": [
+          "procrastination",
+          "lack of progress",
+          "learning from failure",
+          "unrealistic"
+        ],
+        "meaning": "You are dreaming without doing. Take one concrete step today."
+      }
+    },
+    {
+      "id": "knight-of-pentacles",
+      "name": "Knight of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 12,
+      "element": "earth",
+      "symbol": "Knight on a stationary black horse holding a pentacle",
+      "upright": {
+        "keywords": [
+          "efficiency",
+          "routine",
+          "reliability",
+          "methodical"
+        ],
+        "meaning": "Steady, methodical effort will get you there. Stay reliable and keep to your routine."
+      },
+      "reversed": {
+        "keywords": [
+          "boredom",
+          "stagnation",
+          "laziness",
+          "perfectionism"
+        ],
+        "meaning": "Routine has become a rut or caution has become inertia. Shake things up a little."
+      }
+    },
+    {
+      "id": "queen-of-pentacles",
+      "name": "Queen of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 13,
+      "element": "earth",
+      "symbol": "Queen on a flowered throne cradling a pentacle, rabbit nearby",
+      "upright": {
+        "keywords": [
+          "practicality",
+          "nurturing",
+          "down-to-earth",
+          "working parent"
+        ],
+        "meaning": "Combine practical sense with warmth to care for home and work. Create comfort for yourself and others."
+      },
+      "reversed": {
+        "keywords": [
+          "work-life imbalance",
+          "smothering",
+          "financial insecurity",
+          "self-care neglect"
+        ],
+        "meaning": "You are neglecting yourself while caring for everything else. Restore balance between work and home."
+      }
+    },
+    {
+      "id": "king-of-pentacles",
+      "name": "King of Pentacles",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "rank": 14,
+      "element": "earth",
+      "symbol": "King on a throne carved with bulls, grapevines around him",
+      "upright": {
+        "keywords": [
+          "wealth",
+          "business",
+          "abundance",
+          "security"
+        ],
+        "meaning": "You have built material success through discipline. Lead with generosity and steady judgement."
+      },
+      "reversed": {
+        "keywords": [
+          "greed",
+          "stubbornness",
+          "financially inept",
+          "obsessed with status"
+        ],
+        "meaning": "Money or status has become an obsession, or finances are mismanaged. Re-examine your priorities."
+      }
+    }
+  ]
+}

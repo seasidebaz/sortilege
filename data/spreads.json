@@ -1,0 +1,61 @@
+{
+  "spreads": [
+    {
+      "id": "single",
+      "name": "Daily Draw",
+      "description": "One card for guidance on the day ahead.",
+      "columns": 1,
+      "rows": 1,
+      "positions": [
+        { "index": 1, "name": "Guidance", "meaning": "The energy or lesson to carry through today.", "x": 0, "y": 0, "rotated": false }
+      ],
+      "relations": []
+    },
+    {
+      "id": "three-card",
+      "name": "Past · Present · Future",
+      "description": "The classic three-card line: where you have come from, where you stand, where you are heading.",
+      "columns": 3,
+      "rows": 1,
+      "positions": [
+        { "index": 1, "name": "Past", "meaning": "Influences and events that have shaped the situation.", "x": 0, "y": 0, "rotated": false },
+        { "index": 2, "name": "Present", "meaning": "The current state of affairs and the energy around you now.", "x": 1, "y": 0, "rotated": false },
+        { "index": 3, "name": "Future", "meaning": "The likely direction if the current path continues.", "x": 2, "y": 0, "rotated": false }
+      ],
+      "relations": [
+        { "a": 1, "b": 2, "label": "Cause and effect", "text": "How the past has led directly to the present." },
+        { "a": 2, "b": 3, "label": "Momentum", "text": "How today's energy carries forward into what comes next." },
+        { "a": 1, "b": 3, "label": "The arc", "text": "The full story — compare the start and the likely end." }
+      ]
+    },
+    {
+      "id": "celtic-cross",
+      "name": "Celtic Cross",
+      "description": "Ten cards for a deep look at a single question: the cross shows the situation, the staff shows you and the outcome.",
+      "columns": 4,
+      "rows": 4,
+      "positions": [
+        { "index": 1, "name": "The Heart", "meaning": "The core of the matter — what the question is really about.", "x": 1, "y": 1.5, "rotated": false },
+        { "index": 2, "name": "The Challenge", "meaning": "What crosses you: the obstacle or opposing force.", "x": 1, "y": 1.5, "rotated": true },
+        { "index": 3, "name": "The Foundation", "meaning": "The root beneath the situation; often unconscious or long-standing.", "x": 1, "y": 2.5, "rotated": false },
+        { "index": 4, "name": "Recent Past", "meaning": "What is passing out of your life.", "x": 0, "y": 1.5, "rotated": false },
+        { "index": 5, "name": "The Crown", "meaning": "Your conscious aim — what you think you want or the best that can be achieved.", "x": 1, "y": 0.5, "rotated": false },
+        { "index": 6, "name": "Near Future", "meaning": "What is coming into your life soon.", "x": 2, "y": 1.5, "rotated": false },
+        { "index": 7, "name": "Yourself", "meaning": "Your attitude and how you are approaching the matter.", "x": 3, "y": 3, "rotated": false },
+        { "index": 8, "name": "Environment", "meaning": "Other people and outside influences.", "x": 3, "y": 2, "rotated": false },
+        { "index": 9, "name": "Hopes & Fears", "meaning": "What you hope for — and often secretly fear.", "x": 3, "y": 1, "rotated": false },
+        { "index": 10, "name": "Outcome", "meaning": "Where things are heading if nothing changes.", "x": 3, "y": 0, "rotated": false }
+      ],
+      "relations": [
+        { "a": 1, "b": 2, "label": "Heart vs Challenge", "text": "The central tension of the reading: what you face and what stands in the way." },
+        { "a": 3, "b": 5, "label": "Below vs Above", "text": "Unconscious roots against conscious aims — do they pull the same way?" },
+        { "a": 4, "b": 6, "label": "Past to Future", "text": "What is leaving and what is arriving — the timeline across the cross." },
+        { "a": 7, "b": 8, "label": "Self vs Others", "text": "How you see yourself versus how the world around you is acting." },
+        { "a": 9, "b": 10, "label": "Hopes vs Outcome", "text": "Does what you hope for (or fear) match where things are heading?" },
+        { "a": 1, "b": 10, "label": "Start to Finish", "text": "Compare the heart of the matter with its outcome to see the journey." },
+        { "a": 3, "b": 10, "label": "Root to Fruit", "text": "How the foundation ultimately feeds the result." },
+        { "a": 5, "b": 10, "label": "Aim vs Result", "text": "Whether your conscious goal is being realised." }
+      ]
+    }
+  ]
+}
