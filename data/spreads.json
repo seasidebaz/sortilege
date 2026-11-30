@@ -29,6 +29,48 @@
       ]
     },
     {
+      "id": "five-card-cross",
+      "name": "Five-Card Cross",
+      "description": "A cross around the present: what came before, what lies ahead, what lies beneath it and what it could become.",
+      "columns": 3,
+      "rows": 3,
+      "positions": [
+        { "index": 1, "name": "Present", "meaning": "The heart of the matter as it stands now.", "x": 1, "y": 1, "rotated": false },
+        { "index": 2, "name": "Past", "meaning": "What has led here and is now passing.", "x": 0, "y": 1, "rotated": false },
+        { "index": 3, "name": "Future", "meaning": "What is approaching.", "x": 2, "y": 1, "rotated": false },
+        { "index": 4, "name": "Root", "meaning": "The cause underneath the situation.", "x": 1, "y": 2, "rotated": false },
+        { "index": 5, "name": "Potential", "meaning": "The best that could come of this.", "x": 1, "y": 0, "rotated": false }
+      ],
+      "relations": [
+        { "a": 2, "b": 3, "label": "The line of time", "text": "Read past and future together to see which way things are moving." },
+        { "a": 4, "b": 5, "label": "Root and crown", "text": "What lies beneath set against what this could grow into." },
+        { "a": 1, "b": 4, "label": "Cause and effect", "text": "How the root explains what you are living through now." },
+        { "a": 1, "b": 5, "label": "Reaching up", "text": "What the present needs to become its best outcome." }
+      ]
+    },
+    {
+      "id": "horseshoe",
+      "name": "Horseshoe",
+      "description": "Seven cards in a U: the story so far, what stands in the way, and where it is heading.",
+      "columns": 5,
+      "rows": 3,
+      "positions": [
+        { "index": 1, "name": "Past", "meaning": "What has led to this question.", "x": 0, "y": 0, "rotated": false },
+        { "index": 2, "name": "Present", "meaning": "Where things stand now.", "x": 0, "y": 1, "rotated": false },
+        { "index": 3, "name": "Hidden influences", "meaning": "What is at work beneath the surface, unseen or unspoken.", "x": 1, "y": 2, "rotated": false },
+        { "index": 4, "name": "Obstacles", "meaning": "What stands in the way.", "x": 2, "y": 2, "rotated": false },
+        { "index": 5, "name": "Outside influences", "meaning": "Other people and circumstances beyond your control.", "x": 3, "y": 2, "rotated": false },
+        { "index": 6, "name": "Advice", "meaning": "How best to approach the situation.", "x": 4, "y": 1, "rotated": false },
+        { "index": 7, "name": "Outcome", "meaning": "Where things are likely to settle if the advice is heeded.", "x": 4, "y": 0, "rotated": false }
+      ],
+      "relations": [
+        { "a": 1, "b": 7, "label": "The arc", "text": "Compare where the story began with where it is heading." },
+        { "a": 2, "b": 7, "label": "Momentum", "text": "How today's energy carries towards the outcome." },
+        { "a": 3, "b": 5, "label": "Inner and outer", "text": "What is hidden within you, set against what presses from outside." },
+        { "a": 4, "b": 6, "label": "Obstacle and remedy", "text": "The advice answers this obstacle: read them together." }
+      ]
+    },
+    {
       "id": "celtic-cross",
       "name": "Celtic Cross",
       "description": "Ten cards for a deep look at a single question: the cross shows the situation, the staff shows you and the outcome.",
